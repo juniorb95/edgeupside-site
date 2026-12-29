@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edge Upside — Invest with an Edge</title>
+<meta name="description" content="Edge Upside scores any cryptocurrency so you can cut the noise and spot the edge. Coming soon to the App Store.">
+<style>
+  :root{
+    --bg:#0A0F1C; --bg2:#0F1626; --card:#121A2B; --line:#1E293B;
+    --text:#E8EDF6; --muted:#93A1B8; --blue:#3B82F6; --blue2:#60A5FA;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:var(--bg); color:var(--text); line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:960px; margin:0 auto; padding:0 24px}
+  header{padding:28px 0; display:flex; align-items:center; gap:10px}
+  .logo{display:flex; align-items:center; gap:10px; font-weight:600; font-size:18px; letter-spacing:-0.01em}
+  .mark{width:26px; height:26px; border-radius:6px}
+  main{padding:56px 0 40px; text-align:center}
+  .pill{
+    display:inline-block; font-size:13px; font-weight:500; color:var(--blue2);
+    background:rgba(59,130,246,.12); border:1px solid rgba(59,130,246,.3);
+    padding:6px 14px; border-radius:999px; margin-bottom:28px;
+  }
+  h1{font-size:clamp(34px,6vw,56px); line-height:1.1; letter-spacing:-0.02em; font-weight:700}
+  .accent{color:var(--blue2)}
+  .sub{max-width:560px; margin:20px auto 0; color:var(--muted); font-size:clamp(16px,2.5vw,19px)}
+  .cta{
+    display:inline-block; margin-top:32px; background:var(--blue); color:#fff; font-weight:600;
+    font-size:16px; text-decoration:none; padding:14px 28px; border-radius:12px;
+    transition:background .15s ease;
+  }
+  .cta:hover{background:#2F6FE0}
+  .note{margin-top:14px; font-size:13px; color:var(--muted)}
+  .features{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin:64px 0 20px}
+  .feature{
+    background:var(--card); border:1px solid var(--line); border-radius:16px;
+    padding:26px 22px; text-align:left;
+  }
+  .feature h3{font-size:17px; font-weight:600; margin-bottom:8px}
+  .feature p{color:var(--muted); font-size:14.5px}
+  .ficon{
+    width:38px; height:38px; border-radius:10px; background:rgba(59,130,246,.14);
+    display:flex; align-items:center; justify-content:center; margin-bottom:16px; color:var(--blue2); font-size:20px;
+  }
+  footer{border-top:1px solid var(--line); margin-top:56px; padding:28px 0 48px; color:var(--muted); font-size:14px}
+  .frow{display:flex; flex-wrap:wrap; gap:18px; align-items:center; justify-content:center; text-align:center}
+  footer a{color:var(--muted); text-decoration:none}
+  footer a:hover{color:var(--text)}
+  .copy{width:100%; text-align:center; margin-top:16px; font-size:13px; color:#5B6B82}
+  @media(max-width:640px){ .features{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <img class="mark" src="data:image/png;base64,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" alt="Edge Upside">
+        <span>Edge Upside</span>
+      </div>
+    </header>
+
+    <main>
+      <span class="pill">Coming soon to the App Store</span>
+      <h1>Invest with an <span class="accent">Edge</span></h1>
+      <p class="sub">Edge Upside scores any cryptocurrency on the signals that matter — so you can cut through the noise and see where the opportunity is, at a glance.</p>
+      <a class="cta" href="mailto:admin@edgeupside.com?subject=Notify%20me%20about%20Edge%20Upside">Get notified at launch</a>
+      <p class="note">An iPhone app from an independent developer. Launching soon.</p>
+
+      <section class="features">
+        <div class="feature">
+          <div class="ficon">◆</div>
+          <h3>Edge Scores</h3>
+          <p>One clear score for any coin, so you can compare and decide at a glance instead of drowning in charts.</p>
+        </div>
+        <div class="feature">
+          <div class="ficon">★</div>
+          <h3>Watchlist</h3>
+          <p>Save the coins you care about and watch their scores update live, all in one place.</p>
+        </div>
+        <div class="feature">
+          <div class="ficon">$</div>
+          <h3>Profit Calculator</h3>
+          <p>Model your entries, exits, and upside before you ever put money in.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="frow">
+        <a href="https://juniorb95.github.io/edge-legal/privacy.html">Privacy Policy</a>
+        <a href="https://juniorb95.github.io/edge-legal/terms.html">Terms of Service</a>
+        <a href="mailto:admin@edgeupside.com">admin@edgeupside.com</a>
+        <span>Market data by CoinGecko</span>
+      </div>
+      <div class="copy">© 2026 Jorge Bermudez. All rights reserved.</div>
+    </footer>
+  </div>
+</body>
+</html>
